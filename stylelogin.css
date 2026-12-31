@@ -5,4 +5,11 @@ background-color : "green";
 p{
   color : "black";
   background-color : "red";
+<<<<<<< HEAD
   }
+=======
+  style : "italic";
+  height : 100px;
+  width : 200px;
+}
+>>>>>>> style
