@@ -1,4 +1,8 @@
 h2 {
-  color : "green";
-background-color : "yellow";
+  color : "blue";
+background-color : "green";
+}
+p{
+  color : "black";
+  background-color : "red";
 }
